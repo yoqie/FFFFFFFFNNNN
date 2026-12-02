@@ -12,25 +12,25 @@
   "is_docker": false,
   "service_port": "5242",
   "releases": {
-    "2.2.1": {
-      "version": "2.2.1",
-      "release_note": "## 更新内容\n\n### 🚀 Features | 新特性\n\n- **privacy** add plugin whitelist for block bypass (`46b3665`)\n\n### 🐛 Bug Fixes | 修复\n\n- **logs** handle empty daily log table ranges (`0f25af9`)\n\n### 📦 其他更新\n\n- **host** bump version to 2\\.2\\.1 (`e21a9a5`)\n\n## Contracts 版本\n\n- C# 插件依赖：`Router.Contracts` NuGet 包。\n- 本次是否更新：未更新，继续使用 `2.0.0`。\n- 当前采用版本：`2.0.0`。\n\n## Docker 镜像\n\n- 镜像仓库：`hhhhzy/router2api`，镜像标签与本次 Release 版本一致。\n- 支持平台：`linux/amd64`、`linux/arm64`。\n\n## 升级说明\n\n- Docker Compose 部署可执行 `docker compose pull && docker compose up -d` 更新宿主。\n- 更新前请备份配置和持久化数据。\n- 宿主镜像不会自动更新已安装插件，请在管理后台单独检查插件版本及兼容性。",
-      "updated_at": "2026-11-09T18:45:07Z",
+    "2.2.3": {
+      "version": "2.2.3",
+      "release_note": "## 更新内容\n\n### 📦 其他更新\n\n- 更细版本 (`6d09b07`)\n\n- 修改脱敏 (`3d638e8`)\n\n- 提交脱敏问题 (`1247c35`)\n\n- 提交代码 (`ddcb1a9`)\n\n## Contracts 版本\n\n- C# 插件依赖：`Router.Contracts` NuGet 包。\n- 本次是否更新：未更新，继续使用 `2.0.0`。\n- 当前采用版本：`2.0.0`。\n\n## Docker 镜像\n\n- 镜像仓库：`hhhhzy/router2api`，镜像标签与本次 Release 版本一致。\n- 支持平台：`linux/amd64`、`linux/arm64`。\n\n## 升级说明\n\n- Docker Compose 部署可执行 `docker compose pull && docker compose up -d` 更新宿主。\n- 更新前请备份配置和持久化数据。\n- 宿主镜像不会自动更新已安装插件，请在管理后台单独检查插件版本及兼容性。",
+      "updated_at": "2026-12-02T04:22:31Z",
       "packages": {
         "x86": {
-          "version": "2.2.1",
-          "download_url": "https://github.com/yoqie/FFFFFFFFNNNN/releases/download/Router2API-2.2.1/Router2API_v2.2.1_amd64.fpk",
-          "sha256": "e5edc4d29b1aea1b6f2f319b8b2aee857c188f87969b151e837d1dae86ce3d9d",
-          "size": 73739608
+          "version": "2.2.3",
+          "download_url": "https://github.com/yoqie/FFFFFFFFNNNN/releases/download/Router2API-2.2.3/Router2API_v2.2.3_amd64.fpk",
+          "sha256": "731046778f9b7b2ac2a262ebda42a6558e8286de4c9ccda1283cb28a1bbf27c5",
+          "size": 73771248
         },
         "arm": {
-          "version": "2.2.1",
-          "download_url": "https://github.com/yoqie/FFFFFFFFNNNN/releases/download/Router2API-2.2.1/Router2API_v2.2.1_arm64.fpk",
-          "sha256": "0eab27397571ca73c18fc1bf37ffdc6758f9811acafee22b5aeeaafb2fe2fb42",
-          "size": 71020954
+          "version": "2.2.3",
+          "download_url": "https://github.com/yoqie/FFFFFFFFNNNN/releases/download/Router2API-2.2.3/Router2API_v2.2.3_arm64.fpk",
+          "sha256": "7d5a56fd595da1cb2f97dc10eb5d53548e0007cba848002a2f5dd661bd7a57ee",
+          "size": 71042511
         }
       }
     }
   },
-  "updated_at": "2026-11-09T18:45:18.957Z"
+  "updated_at": "2026-12-02T04:22:50.180Z"
 }
