@@ -3,12 +3,12 @@
   "appname": "1panel",
   "displayName": "1Panel",
   "desc": "开源服务器运维管理面板，提供可视化的 Linux 服务器管理。",
-  "version": "2.5.1",
-  "upstream": "2.5.1",
+  "version": "2.6.0",
+  "upstream": "2.6.0",
   "categories": [
     "系统工具"
   ],
   "maintainer_url": "https://github.com/1Panel-dev/1Panel",
-  "fingerprint": "ce0ca1acc7fbe626",
-  "updated_at": "2026-11-12T09:42:16.672Z"
+  "fingerprint": "6c14087b40b01fa1",
+  "updated_at": "2026-12-11T03:17:50.906Z"
 }
